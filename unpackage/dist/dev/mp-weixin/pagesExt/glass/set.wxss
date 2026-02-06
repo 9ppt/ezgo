@@ -1,0 +1,4 @@
+
+page{background: #FFFFFF;}
+.content{padding: 30rpx;line-height: 50rpx;}
+

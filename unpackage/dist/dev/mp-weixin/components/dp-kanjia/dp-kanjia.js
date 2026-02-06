@@ -1,0 +1,11 @@
+(global["webpackJsonp"]=global["webpackJsonp"]||[]).push([["components/dp-kanjia/dp-kanjia"],{7737:function(n,r,t){"use strict";t.r(r);var e=t(7738),o=t(7740);for(var c in o)"default"!==c&&function(n){t.d(r,n,(function(){return o[n]}))}(c);t(7742);var u,a=t(15),i=Object(a["default"])(o["default"],e["render"],e["staticRenderFns"],!1,null,null,null,!1,e["components"],u);i.options.__file="components/dp-kanjia/dp-kanjia.vue",r["default"]=i.exports},7738:function(n,r,t){"use strict";t.r(r);var e=t(7739);t.d(r,"render",(function(){return e["render"]})),t.d(r,"staticRenderFns",(function(){return e["staticRenderFns"]})),t.d(r,"recyclableRender",(function(){return e["recyclableRender"]})),t.d(r,"components",(function(){return e["components"]}))},7739:function(n,r,t){"use strict";var e;t.r(r),t.d(r,"render",(function(){return o})),t.d(r,"staticRenderFns",(function(){return u})),t.d(r,"recyclableRender",(function(){return c})),t.d(r,"components",(function(){return e}));var o=function(){var n=this,r=n.$createElement,t=(n._self._c,"0"!=n.params.showprice?n.t("color1"):null),e=n.t("color1rgb"),o=n.t("color1"),c="0"!=n.params.showprice?n.t("color1"):null,u=n.t("color1rgb"),a=n.t("color1"),i="0"!=n.params.showprice?n.t("color1"):null,l=n.t("color1rgb"),s=n.t("color1");n.$mp.data=Object.assign({},{$root:{m0:t,m1:e,m2:o,m3:c,m4:u,m5:a,m6:i,m7:l,m8:s}})},c=!1,u=[];o._withStripped=!0},7740:function(n,r,t){"use strict";t.r(r);var e=t(7741),o=t.n(e);for(var c in e)"default"!==c&&function(n){t.d(r,n,(function(){return e[n]}))}(c);r["default"]=o.a},7741:function(n,r,t){"use strict";Object.defineProperty(r,"__esModule",{value:!0}),r.default=void 0;var e={props:{params:{},data:{}}};r.default=e},7742:function(n,r,t){"use strict";t.r(r);var e=t(7743),o=t.n(e);for(var c in e)"default"!==c&&function(n){t.d(r,n,(function(){return e[n]}))}(c);r["default"]=o.a},7743:function(n,r,t){}}]);
+//# sourceMappingURL=../../../.sourcemap/mp-weixin/components/dp-kanjia/dp-kanjia.js.map
+;(global["webpackJsonp"] = global["webpackJsonp"] || []).push([
+    'components/dp-kanjia/dp-kanjia-create-component',
+    {
+        'components/dp-kanjia/dp-kanjia-create-component':(function(module, exports, __webpack_require__){
+            __webpack_require__('1')['createComponent'](__webpack_require__(7737))
+        })
+    },
+    [['components/dp-kanjia/dp-kanjia-create-component']]
+]);
